@@ -54,7 +54,7 @@ I care deeply about:
 
 ## 📊 GitHub Stats
 
-![](https://nirzak-streak-stats.vercel.app/?user=ShresthaRaju&theme=dark&hide_border=false)
+![](https://github-readme-streak-stats.herokuapp.com/?user=ShresthaRaju&theme=dark&hide_border=false)
 
 ---
 
