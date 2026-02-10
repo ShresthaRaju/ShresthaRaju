@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://raju-shrestha.com.np"><strong>🌐 Portfolio</strong></a> ·
+  <a href="https://raju-shrestha.com.np"><strong>Portfolio</strong></a> ·
   <a href="https://linkedin.com/in/rajushrestha7"><strong>LinkedIn</strong></a> ·
   <a href="https://medium.com/@raj.shrestha"><strong>Medium</strong></a>
 </p>
@@ -54,17 +54,7 @@ I care deeply about:
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShresthaRaju&theme=dark&hide_border=false&include_all_commits=true&count_private=true" />
-</p>
-
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ShresthaRaju&theme=dark&hide_border=false" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShresthaRaju&theme=dark&hide_border=false&layout=compact" />
-</p>
+![](https://nirzak-streak-stats.vercel.app/?user=ShresthaRaju&theme=dark&hide_border=false)
 
 ---
 
